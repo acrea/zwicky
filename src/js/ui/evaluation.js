@@ -289,8 +289,8 @@ export function renderEvaluation(app) {
   const el = h(
     'div',
     { class: 'eval' },
-    h('section', { class: 'eval-section' }, h('h2', { class: 'section-title' }, 'Option profiles'), renderProfiles(app, opts)),
     h('section', { class: 'eval-section' }, h('h2', { class: 'section-title' }, 'Ratings'), hint, ratings),
+    h('section', { class: 'eval-section' }, h('h2', { class: 'section-title' }, 'Option profiles'), renderProfiles(app, opts)),
   );
   return { el, focusEl };
 }
