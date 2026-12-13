@@ -194,9 +194,9 @@ export function preparePrint(app) {
         'section',
         { class: 'print-section' },
         sectionHead(app, 'Evaluation'),
-        opts.length && space.dims.length ? h('div', { class: 'print-block' }, h('h2', { class: 'section-title' }, 'Option profiles'), renderProfiles(app, opts)) : null,
         space.criteria.length ? h('div', { class: 'print-block' }, h('h2', { class: 'section-title' }, 'Ratings'), ratingMatrix(app, opts, notes)) : null,
         space.criteria.length ? notes.render() : null,
+        opts.length && space.dims.length ? h('div', { class: 'print-block' }, h('h2', { class: 'section-title' }, 'Option profiles'), renderProfiles(app, opts)) : null,
       ),
     );
   }
